@@ -1,10 +1,5 @@
 
-"""
-inference.py  —  SketchEdit-SAM Project
------------------------------------------
-Run the full pipeline on real hand-drawn sketches.
-This is where SAM is actually used for masking.
-"""
+
 
 import os
 import sys
